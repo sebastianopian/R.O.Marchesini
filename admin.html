@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moderazione | Riccardo Oscar Marchesini</title>
+<meta name="description" content="Portfolio artistico di Riccardo Oscar Marchesini. Opere, pensiero e percorso artistico.">
+<link rel="stylesheet" href="css/style.css"></head><body><header class="site-header">
+<a class="logo-link" href="index.html" aria-label="Riccardo Oscar Marchesini, home"><img class="logo" src="images/identita/logo-riccardo.webp" alt="Logo Riccardo Oscar Marchesini"></a>
+<nav class="main-nav" aria-label="Navigazione principale">
+<a href="opere.html">Opere</a><a href="pensiero.html">Pensiero</a><a href="riccardo.html">Riccardo</a><a href="guestbook.html">Guestbook</a>
+</nav><div class="header-empty" aria-hidden="true"></div></header><main><section class="page-intro"><h1>Moderazione</h1><p>Area riservata</p></section>
+<section class="admin-wrap">
+<form id="login-form" class="guestbook-form">
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="username"></div>
+<div class="field"><label for="password">Password</label><input id="password" name="password" type="password" required autocomplete="current-password"></div>
+<button class="primary-button" type="submit">Accedi</button><p class="status" id="login-status" aria-live="polite"></p>
+</form>
+<div id="admin-area" hidden><button class="primary-button" id="logout" type="button">Esci</button><h2>In attesa</h2><div id="pending-messages"></div><h2 style="margin-top:50px">Pubblicati</h2><div id="published-messages"></div></div>
+</section><script type="module" src="js/firebase.js"></script></main><footer class="site-footer">© Riccardo Oscar Marchesini · <a href="privacy.html">Privacy</a></footer></body></html>

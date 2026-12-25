@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guestbook | Riccardo Oscar Marchesini</title>
+<meta name="description" content="Portfolio artistico di Riccardo Oscar Marchesini. Opere, pensiero e percorso artistico.">
+<link rel="stylesheet" href="css/style.css"></head><body><header class="site-header">
+<a class="logo-link" href="index.html" aria-label="Riccardo Oscar Marchesini, home"><img class="logo" src="images/identita/logo-riccardo.webp" alt="Logo Riccardo Oscar Marchesini"></a>
+<nav class="main-nav" aria-label="Navigazione principale">
+<a href="opere.html">Opere</a><a href="pensiero.html">Pensiero</a><a href="riccardo.html">Riccardo</a><a href="guestbook.html">Guestbook</a>
+</nav><div class="header-empty" aria-hidden="true"></div></header><main><section class="page-intro"><h1>Guestbook</h1><p>Lascia un pensiero.</p></section>
+<section class="guestbook-wrap">
+<div class="guestbook-messages"><h2>Messaggi</h2><div class="message-list" id="messages" aria-live="polite"><p class="status">Caricamento messaggi…</p></div></div>
+<div class="guestbook-compose"><h2>Lascia un pensiero</h2>
+<form class="guestbook-form" id="guestbook-form">
+<div class="field"><label for="nickname">Nickname</label><input id="nickname" name="nickname" type="text" maxlength="40" required autocomplete="nickname"></div>
+<div class="field"><label for="testo">Messaggio</label><textarea id="testo" name="testo" required></textarea></div>
+<p class="form-note">Il messaggio sarà pubblicato con il nickname indicato solo dopo approvazione. Non inserire dati personali di altre persone. Informazioni sul trattamento dei dati: <a href="privacy.html"><u>Informativa privacy</u></a>.</p>
+<label class="consent"><input type="checkbox" name="consenso" required><span>Acconsento al trattamento del nickname e del messaggio e alla loro pubblicazione pubblica sul Guestbook dopo l'approvazione del moderatore. So che il messaggio resterà online fino alla sua eventuale rimozione e che posso revocare il consenso scrivendo all'indirizzo indicato nell'informativa privacy.</span></label>
+<button class="primary-button" type="submit">Invia</button><p class="status" id="submit-status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+<script type="module" src="js/firebase.js"></script></main><footer class="site-footer">© Riccardo Oscar Marchesini · <a href="privacy.html">Privacy</a></footer></body></html>
